@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Tailwind CDN -->
+    <template id="tailwind_cdn" inherit_id="web.layout">
+        <xpath expr="//head" position="inside">
+            <script src="https://cdn.tailwindcss.com"></script>
+        </xpath>
+    </template>
+
+    <!-- Include navbar components -->
+    <template id="navbar_components" inherit_id="website.layout" name="Navbar Components">
+        <xpath expr="//head" position="inside">
+            <link rel="stylesheet" href="/website_customizations/static/src/css/components/navbar/navbar.css"/>
+            <script type="text/javascript" src="/website_customizations/static/src/js/components/navbar/navbar.js"></script>
+        </xpath>
+    </template>
+
+    <!-- Include footer assets -->
+    <template id="footer_assets" name="Custom Footer Assets" inherit_id="website.assets_frontend">
+        <xpath expr="//footer" position="inside">
+            <link rel="stylesheet" type="text/css" href="/website_customizations/static/src/css/components/footer/footer.css"/>
+            <script type="text/javascript" src="/website_customizations/static/src/js/components/footer/footer.js"></script>
+        </xpath>
+    </template>
+</odoo>

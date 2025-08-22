@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="footer_brand" name="Footer Brand Section">
+        <div class="footer-section brand">
+            <h3 class="footer-logo">
+                <img src="/website_customizations/static/src/img/logo.png" alt="BiteBlitz" style="height:40px;"/>
+                Cravely
+            </h3>
+            <p>
+                Experience the joy of delicious, chef-crafted meals <br/>
+                delivered right to your home with BiteBlitz
+            </p>
+            <img src="/website_customizations/static/src/img/map.png" alt="map" class="footer-map"/>
+        </div>
+    </template>
+</odoo>

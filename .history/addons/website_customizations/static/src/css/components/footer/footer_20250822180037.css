@@ -1,0 +1,15 @@
+#custom_footer {
+    font-family: 'Montserrat', sans-serif !important;
+}
+
+
+/* All footer links */
+#custom_footer a {
+    color: #7abfba;              /* Default link color */
+    transition: color 0.3s ease; /* Smooth hover transition */
+}
+
+/* Hover effect */
+#custom_footer a:hover {
+    color: #66a39e;
+}

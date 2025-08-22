@@ -1,0 +1,23 @@
+{
+    'name': 'Website Customizations',
+    'version': '1.0',
+    'summary': 'Custom CSS and JS for website animations',
+    'category': 'Website',
+    'depends': ['web', 'website'],
+    'data': [
+        
+    ],
+    'assets': {
+        'web.assets_frontend': [
+            # Load Tailwind config first
+            'website_customizations/static/src/js/tailwind_config.js',
+            # Then load CSS with fonts
+            'website_customizations/static/src/css/tailwind_input.css',
+            # Then component specific files
+         
+        ],
+    },
+    'installable': True,
+    'application': False,
+    'license': 'LGPL-3',
+}

@@ -1,0 +1,7 @@
+#custom_footer {
+    font-family: 'Montserrat', sans-serif !important;
+}
+
+#custom_footer a {
+    transition: color 0.3s ease;
+}
